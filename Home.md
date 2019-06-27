@@ -1,1 +1,0 @@
-# Welcome To The Content Wiki for [sarah-adkins.com](http://sarah-adkins.com)
