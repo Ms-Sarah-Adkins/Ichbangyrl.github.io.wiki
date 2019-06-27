@@ -1,3 +1,3 @@
-Contact Form
-LinkedIn
-Instagram
+* Contact Form
+* LinkedIn
+* Instagram
